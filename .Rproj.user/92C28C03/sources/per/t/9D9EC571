@@ -1,0 +1,28 @@
+{
+    "id": "9D9EC571",
+    "path": "T:/Actuarial/Pricing/Aviation_Aerospace/Space/Resources/R/Launch Data Extract/02_Scripts/shiny launch data extract.R",
+    "project_path": "02_Scripts/shiny launch data extract.R",
+    "type": "r_source",
+    "hash": "2418866221",
+    "contents": "",
+    "dirty": false,
+    "created": 1760093441578.0,
+    "source_on_save": false,
+    "relative_order": 4,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "3,16",
+        "scrollLine": "0",
+        "docOutlineVisible": "1",
+        "docOutlineSize": "127"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1760349293,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1760349293735,
+    "read_only": false,
+    "read_only_alternatives": []
+}
